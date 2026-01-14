@@ -1,0 +1,7 @@
+/.idea/
+
+*.toml
+*.tok
+
+hyserver
+hyserver.exe
